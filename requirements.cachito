@@ -11,10 +11,10 @@
 # Note: this will fail CI checks (check-requirements.sh) and the downstream
 # Cachito build pipeline, so revert before submitting a PR.
 
-ironic @ git+https://github.com/openshift/openstack-ironic@9abb0ea68a9a5645819ca5df6faf7e336ac2e774
-ironic-prometheus-exporter @ git+https://github.com/openshift/openstack-ironic-prometheus-exporter@87e6f36f732ddd4d72f13739e03901626546b187
-sushy @ git+https://github.com/openshift/openstack-sushy@5ab9de95658c55f6ef2d827a480ef311fdb47f0d
-networking-generic-switch @ git+https://github.com/openshift/openstack-networking-generic-switch@747b474d376c3dcdddaae029b055f959e05915c9
+ironic @ git+https://github.com/openshift/openstack-ironic@fab4096165e6e016e75f5a8b0d6a60b3d287c215
+ironic-prometheus-exporter @ git+https://github.com/openshift/openstack-ironic-prometheus-exporter@f1a5f2ac9bf54d6b2b7a15fd1ca56034da3b595d
+sushy @ git+https://github.com/openshift/openstack-sushy@fe679d71fd4c864652302ef55123cf370c9413de
+networking-generic-switch @ git+https://github.com/openshift/openstack-networking-generic-switch@5be20e9555ba67538b6317e5f8260f2db65ab809
 
 # HARDWARE DRIVERS DEPENDENCIES
 proliantutils===2.16.3
